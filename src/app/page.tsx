@@ -1,16 +1,15 @@
 import Link from "next/link";
 import Section from "@/components/Section";
 import EntryCard from "@/components/EntryCard";
-import { education, experience, profile, projects, research, skills } from "@/data/profile";
+import { certifications, education, experience, profile, projects, research, skills } from "@/data/profile";
 
 export default function Home() {
   return (
     <main className="mx-auto max-w-3xl px-4 sm:px-6">
       <section id="about" className="py-16 sm:py-24">
         <h1 className="font-serif text-4xl font-semibold tracking-tight sm:text-5xl">
-          {profile.name}
+          Hey! I&apos;m Dom
         </h1>
-        <p className="mt-4 text-xl leading-relaxed text-muted">{profile.headline}</p>
         <div className="mt-6 space-y-4 leading-relaxed">
           {profile.about.map((p) => (
             <p key={p}>{p}</p>
@@ -66,6 +65,16 @@ export default function Home() {
             </div>
           ))}
         </dl>
+        <h4 className="mt-6 text-sm font-semibold uppercase tracking-wide text-muted">
+          Certifications
+        </h4>
+        <ul className="mt-2 flex flex-wrap gap-2 text-sm">
+          {certifications.map((c) => (
+            <li key={c.name} className="rounded border border-border px-2.5 py-1">
+              {c.name} · {c.issuer} ({c.date})
+            </li>
+          ))}
+        </ul>
       </Section>
 
       <Section id="experience" title="Experience">

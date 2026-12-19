@@ -12,6 +12,13 @@ export type Entry = {
   summary?: string;
   bullets: string[];
   links?: Link[];
+  thumbnail?: string;
+};
+
+export type Certification = {
+  name: string;
+  issuer: string;
+  date: string;
 };
 
 export const profile = {
@@ -20,8 +27,10 @@ export const profile = {
   headline:
     "Cognitive Science student at UC San Diego working on applied machine learning, AI tooling, and systems.",
   about: [
-    "I'm an undergraduate at UC San Diego (Class of 2027) studying Cognitive Science with a specialization in Machine Learning & Neural Computation and a minor in Computer Science.",
-    "My work sits between data science and engineering: I've led an ML research project on Bitcoin's behavior as a financial asset, helped teach COGS 108 (Data Science in Practice), and build tools that put large language models to practical use, like an agent that triages production logs.",
+    "I’m an undergrad researcher at UC San Diego studying Cognitive Science, with a focus in ML + Neural Computation, and minoring in CS. I’m heading towards ML Engineering, building at the intersection of health and biotech applying ML/AI, Neuroscience and Drug Discovery are domains I am passionate about too.",
+    "I’m based in San Diego, California, born (in LA) and raised. Outside of work, I pride myself in epitomizing a “jack of all trades, yet master of none” by happily being bad at: Golf, Surfing, Snowboarding, Tennis, Football, Running, Basketball, Cooking, Hiking/Backpacking, Reading, Investing, etc. The list goes on (and is constantly changing).",
+    "My path wasn’t linear. I went to California Military Institute for high school, where I got my first real exposure to both leadership and engineering. I’ve also run operations and finances for orgs at UCSD like the Inter-fraternity Council and Blockchain at San Diego. I work in my uni’s Undergraduate Admissions office supporting Triton enrollment as a Data Operations Specialist.",
+    "Right now I’m doing applied ML research in Dr. Natasia Courchesne-Krak’s UCSD Psychiatry lab (opioid use disorder, EHR data), teaching data science as a PLA for COGS 108, and building small ML tooling projects on the side — the most recent one is Sentinel Triage, a Claude-powered log triage agent. Long term I’d like to build an AI/ML company; shorter term I’m looking for ML engineering internships and research opportunities that take me closer to that.",
   ],
   location: "San Diego, CA",
   email: "jernigandomenic@gmail.com",
@@ -84,7 +93,23 @@ export const experience: Entry[] = [
 
 export const research: Entry[] = [
   {
+    title: "Undergraduate Research Assistant",
+    thumbnail: "/projects/courchesne-krak-lab.svg",
+    org: "Dr. Natasia Courchesne-Krak Lab — UC San Diego, Department of Psychiatry",
+    location: "La Jolla, CA",
+    dates: "Nov 2026 – Present",
+    tags: ["Clinical research", "EHR data", "Psychiatric genetics"],
+    summary:
+      "Joined a UCSD Psychiatry lab studying opioid use disorder in the POMS cohort; initial scope is replicating a published opioid initial-response paper against newly genotyped data.",
+    bullets: [
+      "Completed CITI training (HIPAA for Researchers, Responsible Conduct of Research) required for electronic health record data access.",
+      "Pitched replication plus subgroup and sensitivity analyses as a starting workflow to the PI.",
+      "Attends the lab’s opioid research and POMS meetings; working with the lead analyst on the planned pipeline.",
+    ],
+  },
+  {
     title: "Is Bitcoin a Financial Instrument? An ML Study of Crypto Market Behavior",
+    thumbnail: "/projects/bitcoin-ml-study.svg",
     org: "ML Research Project Lead — COGS 108, UC San Diego",
     dates: "Jan 2026 – Mar 2026",
     tags: ["Python", "scikit-learn", "Time series"],
@@ -98,6 +123,7 @@ export const research: Entry[] = [
   },
   {
     title: "EMG Brain–Computer Interface Workshop",
+    thumbnail: "/projects/emg-bci-workshop.svg",
     org: "Triton Neurotech, UC San Diego",
     dates: "2026",
     tags: ["Python", "Signal processing", "EMG", "BCI"],
@@ -116,6 +142,7 @@ export const research: Entry[] = [
 export const projects: Entry[] = [
   {
     title: "AI Log Triage Agent",
+    thumbnail: "/projects/sentinel-triage.svg",
     org: "Personal project",
     dates: "Apr 2026 – Present",
     tags: ["Python", "Anthropic API", "LLM evals"],
@@ -130,6 +157,7 @@ export const projects: Entry[] = [
   },
   {
     title: "Pioneer Shell",
+    thumbnail: "/projects/pioneer-shell.svg",
     org: "Systems programming",
     dates: "Mar 2025",
     tags: ["C", "Unix"],
@@ -139,6 +167,7 @@ export const projects: Entry[] = [
   },
   {
     title: "Virtual Memory Allocator",
+    thumbnail: "/projects/vmem-allocator.svg",
     org: "Systems programming",
     dates: "Feb 2025",
     tags: ["C"],
@@ -158,4 +187,9 @@ export const skills: { label: string; items: string[] }[] = [
     label: "Tools",
     items: ["Git/GitHub", "GDB", "Valgrind", "Bash", "Vim", "React", "Next.js", "Vercel", "Anthropic API"],
   },
+];
+
+export const certifications: Certification[] = [
+  { name: "HIPAA for Researchers", issuer: "CITI Program", date: "Nov 2026" },
+  { name: "Responsible Conduct of Research (RCR)", issuer: "CITI Program", date: "Nov 2026" },
 ];

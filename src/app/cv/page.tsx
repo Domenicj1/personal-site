@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { education, experience, profile, projects, research, skills } from "@/data/profile";
+import { certifications, education, experience, profile, projects, research, skills } from "@/data/profile";
 import type { Entry } from "@/data/profile";
 
 export const metadata: Metadata = {
@@ -64,6 +64,10 @@ export default function CvPage() {
           </p>
           <p className="mt-1 text-sm">
             <span className="font-medium">Coursework:</span> {education.coursework.join("; ")}
+          </p>
+          <p className="mt-1 text-sm">
+            <span className="font-medium">Certifications:</span>{" "}
+            {certifications.map((c) => `${c.name} (${c.issuer}, ${c.date})`).join("; ")}
           </p>
         </div>
       </section>
