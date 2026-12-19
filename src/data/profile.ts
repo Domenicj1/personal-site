@@ -39,6 +39,7 @@ export const profile = {
     linkedin: "https://linkedin.com/in/domenic-jernigan",
   },
   resumePdf: "/resume.pdf",
+  photo: "/me.svg",
 };
 
 export const education = {

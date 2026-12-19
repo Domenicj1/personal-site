@@ -7,15 +7,25 @@ export default function Home() {
   return (
     <main className="mx-auto max-w-3xl px-4 sm:px-6">
       <section id="about" className="py-16 sm:py-24">
-        <h1 className="font-serif text-4xl font-semibold tracking-tight sm:text-5xl">
-          Hey! I&apos;m Dom
-        </h1>
-        <div className="mt-6 space-y-4 leading-relaxed">
-          {profile.about.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
+        <div className="flex flex-col-reverse gap-8 sm:flex-row sm:items-start sm:gap-10">
+          <div className="min-w-0 flex-1">
+            <h1 className="font-serif text-4xl font-semibold tracking-tight sm:text-5xl">
+              Hey! I&apos;m Dom
+            </h1>
+            <div className="mt-6 space-y-4 leading-relaxed">
+              {profile.about.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </div>
+          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={profile.photo}
+            alt={profile.shortName}
+            className="h-32 w-32 shrink-0 rounded-full border border-border object-cover shadow-sm sm:h-44 sm:w-44"
+          />
         </div>
-        <div className="mt-8 flex flex-wrap gap-3 text-sm">
+        <div className="mt-10 flex flex-wrap gap-3 text-sm">
           <a
             href={profile.resumePdf}
             className="rounded bg-accent px-4 py-2 font-medium text-bg hover:opacity-90"

@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#4a3a52"/><text x="200" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="150" font-weight="600" fill="rgba(255,255,255,0.88)">V</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <rect width="400" height="300" fill="#faf7f0"/>
+  <text x="200" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="600" fill="#2c2520">heap layout</text>
+  <g transform="translate(20, 70)">
+    <rect x="0" y="0" width="70" height="44" fill="#5a4733" stroke="#2c2520" stroke-width="1.5"/>
+    <text x="35" y="28" text-anchor="middle" font-family="Menlo, monospace" font-size="11" fill="#faf7f0">used</text>
+    <rect x="80" y="0" width="90" height="44" fill="none" stroke="#5a4733" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="125" y="28" text-anchor="middle" font-family="Menlo, monospace" font-size="11" fill="#5a4733">free</text>
+    <rect x="180" y="0" width="60" height="44" fill="#5a4733" stroke="#2c2520" stroke-width="1.5"/>
+    <text x="210" y="28" text-anchor="middle" font-family="Menlo, monospace" font-size="11" fill="#faf7f0">used</text>
+    <rect x="250" y="0" width="110" height="44" fill="none" stroke="#5a4733" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="305" y="28" text-anchor="middle" font-family="Menlo, monospace" font-size="11" fill="#5a4733">free</text>
+  </g>
+  <path d="M 110 160 Q 200 210 320 160" fill="none" stroke="#8b7a60" stroke-width="2" stroke-dasharray="3,3"/>
+  <circle cx="110" cy="160" r="3" fill="#5a4733"/>
+  <polygon points="315,160 325,155 325,165" fill="#5a4733"/>
+  <text x="200" y="230" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#5a4733" font-style="italic">free list</text>
+  <text x="200" y="265" text-anchor="middle" font-family="Menlo, monospace" font-size="12" fill="#2c2520">malloc() / free()</text>
+</svg>

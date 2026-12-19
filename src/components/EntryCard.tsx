@@ -13,7 +13,7 @@ export default function EntryCard({ entry }: { entry: Entry }) {
   return (
     <article className="group py-5 first:pt-0 sm:flex sm:gap-5">
       {entry.thumbnail && (
-        <div className="mb-4 overflow-hidden rounded-md border border-border sm:mb-0 sm:h-28 sm:w-40 sm:shrink-0">
+        <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-md border border-border sm:mb-0 sm:aspect-auto sm:h-28 sm:w-40 sm:shrink-0">
           {thumbHref ? (
             <a
               href={thumbHref}

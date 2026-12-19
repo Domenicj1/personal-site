@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#5c4a2e"/><text x="200" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="150" font-weight="600" fill="rgba(255,255,255,0.88)">B</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <rect width="400" height="300" fill="#fffaf2"/>
+  <text x="200" y="35" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="600" fill="#2c2520">BTC vs S&amp;P 500</text>
+  <line x1="40" y1="230" x2="380" y2="230" stroke="#5c4a2e" stroke-width="1"/>
+  <line x1="40" y1="60" x2="40" y2="230" stroke="#5c4a2e" stroke-width="1"/>
+  <polyline points="40,180 70,145 100,195 130,100 160,130 190,70 220,160 250,105 280,85 310,145 340,75 370,115" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <polyline points="40,195 70,175 100,185 130,145 160,155 190,125 220,165 250,140 280,125 310,145 340,120 370,135" fill="none" stroke="#5c4a2e" stroke-width="2" stroke-dasharray="4,2"/>
+  <rect x="285" y="245" width="12" height="8" fill="#f59e0b"/>
+  <text x="301" y="253" font-family="Menlo, monospace" font-size="11" fill="#2c2520">BTC</text>
+  <rect x="330" y="245" width="12" height="8" fill="#5c4a2e"/>
+  <text x="346" y="253" font-family="Menlo, monospace" font-size="11" fill="#2c2520">S&amp;P</text>
+  <text x="50" y="270" font-family="Menlo, monospace" font-size="11" fill="#2c2520">ρ ≈ 0.65 (COVID era)</text>
+</svg>

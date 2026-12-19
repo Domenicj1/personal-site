@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#2e5255"/><text x="200" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="150" font-weight="600" fill="rgba(255,255,255,0.88)">E</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <rect width="400" height="300" fill="#eaf5f3"/>
+  <text x="200" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="600" fill="#1a3537">EMG signal → trigger</text>
+  <line x1="20" y1="115" x2="380" y2="115" stroke="#2e5255" stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>
+  <text x="378" y="110" text-anchor="end" font-family="Menlo, monospace" font-size="10" fill="#2e5255" opacity="0.7">threshold</text>
+  <polyline points="20,170 50,170 60,165 75,172 90,170 100,160 110,170 125,170 140,100 148,210 156,85 164,215 172,105 185,170 220,170 232,135 248,170 265,170 285,170 300,90 308,215 316,80 324,220 332,100 345,170 380,170" fill="none" stroke="#1a5155" stroke-width="2"/>
+  <g>
+    <rect x="135" y="245" width="38" height="24" rx="4" fill="#1a5155"/>
+    <text x="154" y="261" text-anchor="middle" font-family="Menlo, monospace" font-size="11" fill="#eaf5f3">flex</text>
+    <rect x="285" y="245" width="38" height="24" rx="4" fill="#1a5155"/>
+    <text x="304" y="261" text-anchor="middle" font-family="Menlo, monospace" font-size="11" fill="#eaf5f3">flex</text>
+  </g>
+</svg>
