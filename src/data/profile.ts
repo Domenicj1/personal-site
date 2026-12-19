@@ -54,9 +54,11 @@ export const education = {
     "CSE 100: Advanced Data Structures",
     "CSE 160: Parallel Computing",
     "COGS 109: Data analysis and Modeling",
-    "COGS 118A: Supervised ML Algorithms",
+    "COGS 185: Advanced ML Algorithms",
+    "COGS 181: Neural Networks & Deep Learning",
     "COGS 107B: Systems Neuroscience",
-    "Math 180A: Probability and Statistics"
+    "Math 180A: Probability and Statistics",
+    "COGS 118C: Neural Signal Processing",
   ],
 };
 
@@ -184,18 +186,20 @@ export const projects: Entry[] = [
 ];
 
 export const skills: { label: string; items: string[] }[] = [
-  { label: "Languages", items: ["Python", "Java", "C", "JavaScript", "TypeScript", "SQL"] },
+  { label: "Languages", items: ["Python", "Java", "C", "JavaScript", "TypeScript", "SQL", "R"] },
   {
     label: "ML & Data",
     items: ["pandas", "NumPy", "scikit-learn", "Jupyter", "Tableau", "SQL Workbench", "Excel"],
   },
   {
     label: "Tools",
-    items: ["Git/GitHub", "GDB", "Valgrind", "Bash", "Vim", "React", "Next.js", "Vercel", "Anthropic API"],
+    items: ["Git/GitHub", "GDB", "Valgrind", "Bash", "Vim", "React", "Next.js", "Vercel", "Anthropic API", "Google API"],
   },
 ];
 
 export const certifications: Certification[] = [
   { name: "HIPAA for Researchers", issuer: "CITI Program", date: "Nov 2026" },
   { name: "Responsible Conduct of Research (RCR)", issuer: "CITI Program", date: "Nov 2026" },
+  { name: "Drug Development Product Management", issuer: "UCSD Coursera", date: "Dec 2026"},
+  { name: "IBM Machine Learning", issuer: "UCSD Coursera", date: "Jan 2027"}
 ];
