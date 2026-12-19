@@ -27,7 +27,7 @@ export const profile = {
   headline:
     "Cognitive Science student at UC San Diego working on applied machine learning, AI tooling, and systems.",
   about: [
-    "I’m an undergrad researcher at UC San Diego studying Cognitive Science, with a focus in ML + Neural Computation, and minoring in CS. I’m heading towards ML Engineering, building at the intersection of health and biotech applying ML/AI, Neuroscience and Drug Discovery are domains I am passionate about too.",
+    "I’m an undergrad researcher at UC San Diego studying Cognitive Science—specializing in ML and Neural Computation—alongside a CS minor. Next, I’m heading into ML Engineering to build at the intersection of health and biotech, with a strong focus on neuroscience and drug discovery.",
     "I’m based in San Diego, California, born (in LA) and raised. Outside of work, I pride myself in epitomizing a “jack of all trades, yet master of none” by happily being bad at: Golf, Surfing, Snowboarding, Tennis, Football, Running, Basketball, Cooking, Hiking/Backpacking, Reading, Investing, etc. The list goes on (and is constantly changing).",
     "My path wasn’t linear. I went to California Military Institute for high school, where I got my first real exposure to both leadership and engineering. I’ve also run operations and finances for orgs at UCSD like the Inter-fraternity Council and Blockchain at San Diego. I work in my uni’s Undergraduate Admissions office supporting Triton enrollment as a Data Operations Specialist.",
     "Right now I’m doing applied ML research in Dr. Natasia Courchesne-Krak’s UCSD Psychiatry lab (opioid use disorder, EHR data), teaching data science as a PLA for COGS 108, and building small ML tooling projects on the side — the most recent one is Sentinel Triage, a Claude-powered log triage agent. Long term I’d like to build an AI/ML company; shorter term I’m looking for ML engineering internships and research opportunities that take me closer to that.",
@@ -39,7 +39,7 @@ export const profile = {
     linkedin: "https://linkedin.com/in/domenic-jernigan",
   },
   resumePdf: "/resume.pdf",
-  photo: "/me.svg",
+  photo: "/me.jpg",
 };
 
 export const education = {
@@ -52,6 +52,11 @@ export const education = {
   coursework: [
     "COGS 108: Data Science in Practice",
     "CSE 100: Advanced Data Structures",
+    "CSE 160: Parallel Computing",
+    "COGS 109: Data analysis and Modeling",
+    "COGS 118A: Supervised ML Algorithms",
+    "COGS 107B: Systems Neuroscience",
+    "Math 180A: Probability and Statistics"
   ],
 };
 
@@ -135,7 +140,7 @@ export const research: Entry[] = [
       "Removes DC offset, rectifies, and smooths the raw EMG signal, then calibrates a per-user threshold from rest and flex recordings to turn a flex into a real-time game trigger.",
     ],
     links: [
-      { label: "Code", href: "https://github.com/Domenicj1/Triton-Neurotech-EMG-Workshop" },
+      { label: "Code", href: "https://github.com/Sid6154/TNT-Ceiling-Benchmark.git" },
     ],
   },
 ];
