@@ -16,8 +16,8 @@
   --color-border: var(--border);
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
-  --font-sans: var(--font-sans-body);
-  --font-serif: var(--font-serif-display);
+  --font-sans: "Times New Roman", Times, serif;
+  --font-serif: "Times New Roman", Times, serif;
 }
 
 html {
@@ -28,6 +28,7 @@ html {
 body {
   background: var(--bg);
   color: var(--fg);
+  font-weight: 500;
 }
 
 @media print {

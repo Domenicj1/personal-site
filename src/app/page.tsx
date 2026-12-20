@@ -15,7 +15,7 @@ export default function Home() {
       <section id="about" className="py-16 sm:py-24">
         <div className="flex flex-col-reverse gap-8 sm:flex-row sm:items-start sm:gap-10">
           <div className="min-w-0 flex-1">
-            <h1 className={`${instrumentSerif.className} text-4xl tracking-tight sm:text-5xl`}>
+            <h1 className={`${instrumentSerif.className} text-4xl tracking-tight sm:text-4xl`}>
               Hey! I&apos;m Dom
             </h1>
             <div className="mt-6 space-y-4 leading-relaxed">
