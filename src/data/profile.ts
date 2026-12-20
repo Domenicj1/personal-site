@@ -60,6 +60,8 @@ export const education = {
     "COGS 107B: Systems Neuroscience",
     "Math 180A: Probability and Statistics",
     "COGS 118C: Neural Signal Processing",
+    "CSE 29; Systems Programming and Software Tools",
+    "COGS 100: Cyborgs Now and in the Future",
   ],
 };
 
@@ -151,6 +153,22 @@ export const research: Entry[] = [
 
 export const projects: Entry[] = [
   {
+    title: "Predicting Hospital Readmission for Diabetes Patients + Patient-Leakage Analysis",
+    thumbnail: "/projects/diabetes-readmission.svg",
+    org: "COGS 109 Group ML Project — UC San Diego",
+    location: "La Jolla, CA",
+    dates: "Oct 2026 – Dec 2026",
+    tags: ["Python", "LightGBM", "scikit-learn", "Leakage analysis"],
+    summary:
+      "On ~100,000 inpatient encounters from UCI’s Diabetes 130-US Hospitals dataset, built and compared models to predict readmission for patients with diabetes — and audited the group’s own data split for patient-level leakage.",
+    bullets: [
+      "Tuned LightGBM reached AUC 0.700 on unseen patients (vs. 0.522 majority baseline and AUC 0.688 for elastic-net logistic regression); strongest predictor was number of inpatient visits in the past year, consistent across models.",
+      "Flagged that a random row-wise split put 42% of test encounters in the hands of patients already seen during training; led the team to adopt a patient-grouped split (GroupShuffleSplit + StratifiedGroupKFold).",
+      "Measured the leakage effect across 10 random splits — inflated AUC by only 0.002–0.003 on this dataset.",
+    ],
+    links: [{ label: "Code", href: "https://github.com/Domenicj1/diabetes-readmission-prediction" }],
+  },
+  {
     title: "AI Log Triage Agent",
     thumbnail: "/projects/sentinel-triage.svg",
     org: "Personal project",
@@ -174,7 +192,7 @@ export const projects: Entry[] = [
     bullets: [
       "A Unix-like shell supporting command execution, piping, and I/O redirection.",
     ],
-    links: [{ label: "Code", href: "" }],
+    links: [{ label: "Code", href: "https://github.com/Domenicj1/pioneer-shell" }],
   },
   {
     title: "Virtual Memory Allocator",
@@ -185,6 +203,7 @@ export const projects: Entry[] = [
     bullets: [
       "A custom malloc/free implementation with explicit free-list management.",
     ],
+    links: [{ label: "Code", href: "https://github.com/Domenicj1/virtual-memory-allocator" }],
   },
 ];
 

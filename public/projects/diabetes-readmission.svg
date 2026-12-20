@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <rect width="400" height="300" fill="#f0f4f8"/>
+  <text x="200" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="600" fill="#1a3a5c">ROC — readmission</text>
+  <line x1="50" y1="240" x2="370" y2="240" stroke="#1a3a5c" stroke-width="1"/>
+  <line x1="50" y1="60"  x2="50"  y2="240" stroke="#1a3a5c" stroke-width="1"/>
+  <line x1="50" y1="240" x2="370" y2="60" stroke="#8aa0b8" stroke-width="1" stroke-dasharray="4,3"/>
+  <path d="M 50 240 C 90 150, 150 100, 220 82 S 340 65, 370 60" fill="none" stroke="#1f6fba" stroke-width="2.5"/>
+  <path d="M 50 240 C 95 170, 160 125, 225 105 S 345 78, 370 60" fill="none" stroke="#5c3a3a" stroke-width="2" stroke-dasharray="5,3"/>
+  <rect x="235" y="248" width="12" height="8" fill="#1f6fba"/>
+  <text x="252" y="256" font-family="Menlo, monospace" font-size="10" fill="#1a3a5c">LightGBM 0.700</text>
+  <rect x="235" y="266" width="12" height="8" fill="#5c3a3a"/>
+  <text x="252" y="274" font-family="Menlo, monospace" font-size="10" fill="#1a3a5c">ElasticNet 0.688</text>
+  <text x="56" y="260" font-family="Menlo, monospace" font-size="10" fill="#8aa0b8">FPR →</text>
+</svg>
