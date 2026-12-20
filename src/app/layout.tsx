@@ -32,7 +32,7 @@ export default function RootLayout({
       <body className="min-h-screen font-sans">
         <SiteHeader />
         {children}
-        <footer className="no-print mx-auto max-w-3xl border-t border-border px-4 py-10 text-sm text-muted sm:px-6">
+        <footer className="no-print mx-auto max-w-4xl border-t border-border px-4 py-10 text-sm text-muted sm:px-6">
           © {new Date().getFullYear()} {profile.shortName}
         </footer>
       </body>

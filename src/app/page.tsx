@@ -11,14 +11,14 @@ const instrumentSerif = Instrument_Serif({
 
 export default function Home() {
   return (
-    <main className="mx-auto max-w-3xl px-4 sm:px-6">
+    <main className="mx-auto max-w-4xl px-4 sm:px-6">
       <section id="about" className="py-16 sm:py-24">
         <div className="flex flex-col-reverse gap-8 sm:flex-row sm:items-start sm:gap-10">
           <div className="min-w-0 flex-1">
             <h1 className={`${instrumentSerif.className} text-4xl tracking-tight sm:text-4xl`}>
               Hey! I&apos;m Dom
             </h1>
-            <div className="mt-6 space-y-4 leading-relaxed">
+            <div className="mt-6 space-y-3 leading-relaxed">
               {profile.about.map((p) => (
                 <p key={p}>{p}</p>
               ))}

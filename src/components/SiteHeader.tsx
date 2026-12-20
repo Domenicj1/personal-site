@@ -12,7 +12,7 @@ const sections = [
 export default function SiteHeader() {
   return (
     <header className="no-print sticky top-0 z-10 border-b border-border bg-bg/90 backdrop-blur">
-      <nav className="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 sm:px-6 py-3">
+      <nav className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 sm:px-6 py-3">
         <Link href="/" className="font-serif text-lg font-semibold">
           {profile.shortName}
         </Link>
