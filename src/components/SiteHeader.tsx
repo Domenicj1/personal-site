@@ -12,11 +12,11 @@ const sections = [
 export default function SiteHeader() {
   return (
     <header className="no-print sticky top-0 z-10 border-b border-border bg-bg/90 backdrop-blur">
-      <nav className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 sm:px-6 py-3">
-        <Link href="/" className="font-serif text-lg font-semibold">
+      <nav className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 sm:px-6 py-6">
+        <Link href="/" className="font-serif text-2xl font-semibold">
           {profile.shortName}
         </Link>
-        <ul className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
+        <ul className="flex flex-wrap items-center gap-x-6 gap-y-2 text-lg text-muted">
           {sections.map((s) => (
             <li key={s.href}>
               <Link href={s.href} className="hover:text-accent">
@@ -32,7 +32,7 @@ export default function SiteHeader() {
           <li>
             <a
               href={profile.resumePdf}
-              className="rounded border border-accent px-2.5 py-1 text-accent hover:bg-accent-soft"
+              className="rounded border border-accent px-4 py-2 text-accent hover:bg-accent-soft"
             >
               Resume
             </a>
