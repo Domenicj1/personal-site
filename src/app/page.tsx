@@ -2,7 +2,7 @@ import Link from "next/link";
 import Section from "@/components/Section";
 import EntryCard from "@/components/EntryCard";
 import { Mail, Github, Linkedin, MapPin } from "lucide-react";
-import GlitchFlashHeadshot from "@/components/GlitchFlashHeadshot";
+import MatrixHeadshot from "@/components/MatrixHeadshot";
 import { Instrument_Serif } from "next/font/google";
 import { certifications, education, experience, profile, projects, research, skills } from "@/data/profile";
 
@@ -26,7 +26,7 @@ export default function Home() {
               ))}
             </div>
           </div>
-          <GlitchFlashHeadshot src={profile.photo} alt={profile.shortName} />
+          <MatrixHeadshot src={profile.photo} alt={profile.shortName} />
         </div>
         <div className="mt-10 flex flex-wrap gap-4 text-lg">
           <a
