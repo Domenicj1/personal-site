@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Section from "@/components/Section";
 import EntryCard from "@/components/EntryCard";
-import ScrambleHeadshot from "@/components/ScrambleHeadshot";
+import GlitchFlashHeadshot from "@/components/GlitchFlashHeadshot";
 import { Instrument_Serif } from "next/font/google";
 import { certifications, education, experience, profile, projects, research, skills } from "@/data/profile";
 
@@ -25,7 +25,7 @@ export default function Home() {
               ))}
             </div>
           </div>
-          <ScrambleHeadshot src={profile.photo} alt={profile.shortName} />
+          <GlitchFlashHeadshot src={profile.photo} alt={profile.shortName} />
         </div>
         <div className="mt-10 flex flex-wrap gap-4 text-lg">
           <a
