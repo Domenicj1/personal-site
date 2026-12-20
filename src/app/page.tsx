@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Section from "@/components/Section";
 import EntryCard from "@/components/EntryCard";
+import { Mail, Github, Linkedin, MapPin } from "lucide-react";
 import GlitchFlashHeadshot from "@/components/GlitchFlashHeadshot";
 import { Instrument_Serif } from "next/font/google";
 import { certifications, education, experience, profile, projects, research, skills } from "@/data/profile";
@@ -118,28 +119,28 @@ export default function Home() {
           I&apos;m looking for internships and research opportunities in machine learning and AI
           engineering. The best way to reach me is email.
         </p>
-        <ul className="mt-5 space-y-2">
-          <li>
-            <span className="inline-block w-20 text-sm text-muted">Email</span>
+        <ul className="mt-5 space-y-3">
+          <li className="flex items-center gap-3">
+            <Mail size={18} className="shrink-0 text-muted" aria-hidden="true" />
             <a href={`mailto:${profile.email}`} className="text-accent underline underline-offset-2">
               {profile.email}
             </a>
           </li>
-          <li>
-            <span className="inline-block w-20 text-sm text-muted">GitHub</span>
+          <li className="flex items-center gap-3">
+            <Github size={18} className="shrink-0 text-muted" aria-hidden="true" />
             <a href={profile.links.github} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
               github.com/Domenicj1
             </a>
           </li>
-          <li>
-            <span className="inline-block w-20 text-sm text-muted">LinkedIn</span>
+          <li className="flex items-center gap-3">
+            <Linkedin size={18} className="shrink-0 text-muted" aria-hidden="true" />
             <a href={profile.links.linkedin} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
               linkedin.com/in/domenic-jernigan
             </a>
           </li>
-          <li>
-            <span className="inline-block w-20 text-sm text-muted">Location</span>
-            {profile.location}
+          <li className="flex items-center gap-3">
+            <MapPin size={18} className="shrink-0 text-muted" aria-hidden="true" />
+            <span>{profile.location}</span>
           </li>
         </ul>
       </Section>
