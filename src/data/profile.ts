@@ -104,18 +104,19 @@ export const experience: Entry[] = [
 
 export const research: Entry[] = [
   {
-    title: "Undergraduate Research Assistant",
+    title: "Research Assistant",
     thumbnail: "/projects/courchesne-krak-lab.svg",
     org: "Dr. Natasia Courchesne-Krak Lab — UC San Diego, Department of Psychiatry",
     location: "La Jolla, CA",
-    dates: "Nov 2026 – Present",
-    tags: ["Clinical research", "EHR data", "Psychiatric genetics"],
+    dates: "Oct 2026 – Present",
+    tags: ["Clinical research", "EHR data", "R", "SQL", "Python"],
     summary:
-      "Joined a UCSD Psychiatry lab studying opioid use disorder in the POMS cohort; initial scope is replicating a published opioid initial-response paper against newly genotyped data.",
+      "ML and statistical research on opioid use disorder (OUD) in a UCSD Psychiatry lab, working on a 200,000-patient IRB-approved sub-cohort of electronic health record and survey data.",
     bullets: [
-      "Completed CITI training (HIPAA for Researchers, Responsible Conduct of Research) required for electronic health record data access.",
-      "Pitched replication plus subgroup and sensitivity analyses as a starting workflow to the PI.",
-      "Attends the lab’s opioid research and POMS meetings; working with the lead analyst on the planned pipeline.",
+      "Analyze EHR and survey data from a 200,000-patient IRB-approved sub-cohort in R, SQL, and Python to support machine learning and statistical research on OUD.",
+      "Build and maintain data pipelines that clean, transform, and aggregate high-volume clinical data, with validation checks for reproducibility.",
+      "Run exploratory data analysis, feature engineering, and sensitivity analyses; turn research questions into cohort definitions with lab researchers.",
+      "Completed CITI training (HIPAA for Researchers, Responsible Conduct of Research) required for EHR data access.",
     ],
   },
   {
@@ -143,7 +144,8 @@ export const research: Entry[] = [
     summary:
       "Research project team benchmarking low-cost consumer BCI headsets — asking whether what they report during motor-imagery tasks actually reflects cortical activity or is dominated by muscle and ocular artifacts.",
     bullets: [
-      "Accepted onto the Triton Neurotech software research team (Oct 2026); contributing to the benchmarking workflow that pits classifier performance on neural epochs against artifact-only epochs to probe whether cheap EEG/sEMG devices decode true signal.",
+      "Designing a study to benchmark low-cost EEG systems on SSVEP and P300 paradigms, testing whether classifiers decode neural responses or artifacts (EOG, facial sEMG, head motion).",
+      "Planning comparisons of EEG-only, artifact-only, and combined models with channel and frequency ablations and same-session vs. cross-session evaluation, in Python and scikit-learn.",
       "Completed the Triton Neurotech Fall 2026 workshop series (EMG & BCIs, EEG, Deep Learning) as foundational training for the project.",
     ],
     links: [
@@ -166,6 +168,7 @@ export const projects: Entry[] = [
       "Own the reputation and risk-signal module (reputation.py): pulls litigation and legal disclosures from SEC 10-K filings and public news into a reputation flag, tagged headlines, and a summary that feed the team’s 2-page credit summary.",
       "The team’s API-based retrieval-augmented generation (RAG) pipeline cuts memo prep from 60–90 minutes to about 15 — a 75–83% reduction.",
     ],
+    links: [{ label: "Team repo", href: "https://github.com/Robert-ech/AI-Slide-Deck" }],
   },
   {
     title: "Predicting Hospital Readmission for Diabetes Patients + Patient-Leakage Analysis",
