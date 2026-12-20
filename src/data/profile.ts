@@ -134,16 +134,17 @@ export const research: Entry[] = [
     links: [{ label: "Code", href: "https://github.com/Domenicj1/cogs108_WI26_project" }],
   },
   {
-    title: "EMG Brain–Computer Interface Workshop",
+    title: "Are cheap EEG/sEMG BCIs decoding the brain, or artifacts?",
     thumbnail: "/projects/emg-bci-workshop.svg",
-    org: "Triton Neurotech, UC San Diego",
-    dates: "2026",
-    tags: ["Python", "Signal processing", "EMG", "BCI"],
+    org: "Triton Neurotech Research Project — UC San Diego",
+    location: "La Jolla, CA",
+    dates: "Oct 2026 – Present",
+    tags: ["Python", "EEG", "sEMG", "Motor imagery", "Signal processing", "BCI"],
     summary:
-      "A hands-on workshop where participants control a game with their forearm muscles, using consumer EMG hardware and a real-time Python signal pipeline.",
+      "Research project team benchmarking low-cost consumer BCI headsets — asking whether what they report during motor-imagery tasks actually reflects cortical activity or is dominated by muscle and ocular artifacts.",
     bullets: [
-      "Reads muscle activity from a MindRove armband or OpenBCI Ganglion over LSL, UDP, or direct SDK connections, with keyboard and synthetic modes for testing without hardware.",
-      "Removes DC offset, rectifies, and smooths the raw EMG signal, then calibrates a per-user threshold from rest and flex recordings to turn a flex into a real-time game trigger.",
+      "Accepted onto the Triton Neurotech software research team (Oct 2026); contributing to the benchmarking workflow that pits classifier performance on neural epochs against artifact-only epochs to probe whether cheap EEG/sEMG devices decode true signal.",
+      "Completed the Triton Neurotech Fall 2026 workshop series (EMG & BCIs, EEG, Deep Learning) as foundational training for the project.",
     ],
     links: [
       { label: "Code", href: "https://github.com/Sid6154/TNT-Ceiling-Benchmark.git" },
