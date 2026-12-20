@@ -154,6 +154,20 @@ export const research: Entry[] = [
 
 export const projects: Entry[] = [
   {
+    title: "AI Credit Memo Tool for JPMorgan",
+    thumbnail: "/projects/jpm-ai-credit-memo.svg",
+    org: "DS3 AI/ML Consulting — UC San Diego",
+    location: "San Diego, CA",
+    dates: "Oct 2026 – Present",
+    tags: ["Python", "RAG", "SEC EDGAR", "LLM", "Credit analysis"],
+    summary:
+      "Reputation and Risk Data Engineer on a 5-student team building an AI credit memo tool for a JPMorgan banking analyst on the Innovation Economy team.",
+    bullets: [
+      "Own the reputation and risk-signal module (reputation.py): pulls litigation and legal disclosures from SEC 10-K filings and public news into a reputation flag, tagged headlines, and a summary that feed the team’s 2-page credit summary.",
+      "The team’s API-based retrieval-augmented generation (RAG) pipeline cuts memo prep from 60–90 minutes to about 15 — a 75–83% reduction.",
+    ],
+  },
+  {
     title: "Predicting Hospital Readmission for Diabetes Patients + Patient-Leakage Analysis",
     thumbnail: "/projects/diabetes-readmission.svg",
     org: "COGS 109 Group ML Project — UC San Diego",
