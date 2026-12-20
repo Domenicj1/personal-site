@@ -129,6 +129,7 @@ export const research: Entry[] = [
       "Engineered features and trained regression, classification, and clustering models; used time-series forecasting to benchmark Bitcoin against equities, commodities, and currency indices.",
       "Owned scoping, delegation, and experiment design across the 10-week project; authored the final report and presentation (course grade: A).",
     ],
+    links: [{ label: "Code", href: "https://github.com/Domenicj1/cogs108_WI26_project" }],
   },
   {
     title: "EMG Brain–Computer Interface Workshop",
@@ -173,6 +174,7 @@ export const projects: Entry[] = [
     bullets: [
       "A Unix-like shell supporting command execution, piping, and I/O redirection.",
     ],
+    links: [{ label: "Code", href: "" }],
   },
   {
     title: "Virtual Memory Allocator",
@@ -199,8 +201,8 @@ export const skills: { label: string; items: string[] }[] = [
 ];
 
 export const certifications: Certification[] = [
-  { name: "HIPAA for Researchers", issuer: "CITI Program", date: "Nov 2026" },
-  { name: "Responsible Conduct of Research (RCR)", issuer: "CITI Program", date: "Nov 2026" },
+  { name: "HIPAA for Researchers", issuer: "CITI Program", date: "Nov 2026", url: "https://www.citiprogram.org/verify/?w273120dd-1576-4475-8a11-5a528d8f40f6-80822264" },
+  { name: "Responsible Conduct of Research (RCR)", issuer: "CITI Program", date: "Nov 2026", url: "https://www.citiprogram.org/verify/?wec1add7e-adb0-4bb9-82b8-b9698f4b213c-80822265" },
   { name: "Drug Development Product Management", issuer: "UCSD Coursera", date: "Dec 2026"},
   { name: "IBM Machine Learning", issuer: "UCSD Coursera", date: "Jan 2027"}
 ];
