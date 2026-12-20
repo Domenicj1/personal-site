@@ -60,7 +60,7 @@ export const education = {
     "COGS 107B: Systems Neuroscience",
     "Math 180A: Probability and Statistics",
     "COGS 118C: Neural Signal Processing",
-    "CSE 29; Systems Programming and Software Tools",
+    "CSE 29: Systems Programming and Software Tools",
     "COGS 100: Cyborgs Now and in the Future",
   ],
 };
