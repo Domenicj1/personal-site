@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Section from "@/components/Section";
 import EntryCard from "@/components/EntryCard";
+import SurfingHeadshot from "@/components/SurfingHeadshot";
 import { Instrument_Serif } from "next/font/google";
 import { certifications, education, experience, profile, projects, research, skills } from "@/data/profile";
 
@@ -24,12 +25,7 @@ export default function Home() {
               ))}
             </div>
           </div>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={profile.photo}
-            alt={profile.shortName}
-            className="h-48 w-48 shrink-0 rounded-full border border-border object-cover shadow-sm sm:h-72 sm:w-72"
-          />
+          <SurfingHeadshot src={profile.photo} alt={profile.shortName} />
         </div>
         <div className="mt-10 flex flex-wrap gap-4 text-lg">
           <a
