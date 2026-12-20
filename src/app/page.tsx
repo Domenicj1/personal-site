@@ -82,11 +82,31 @@ export default function Home() {
           Certifications
         </h4>
         <ul className="mt-2 flex flex-wrap gap-2 text-sm">
-          {certifications.map((c) => (
-            <li key={c.name} className="rounded border border-border px-2.5 py-1">
-              {c.name} · {c.issuer} ({c.date})
-            </li>
-          ))}
+          {certifications.map((c) => {
+            const label = (
+              <>
+                {c.name} · {c.issuer} ({c.date})
+              </>
+            );
+            return (
+              <li key={c.name}>
+                {c.url ? (
+                  <a
+                    href={c.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block rounded border border-border px-2.5 py-1 transition-colors hover:border-accent hover:text-accent"
+                  >
+                    {label}
+                  </a>
+                ) : (
+                  <span className="inline-block rounded border border-border px-2.5 py-1">
+                    {label}
+                  </span>
+                )}
+              </li>
+            );
+          })}
         </ul>
       </Section>
 

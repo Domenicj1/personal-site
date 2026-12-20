@@ -19,6 +19,7 @@ export type Certification = {
   name: string;
   issuer: string;
   date: string;
+  url?: string;
 };
 
 export const profile = {

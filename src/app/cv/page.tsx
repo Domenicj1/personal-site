@@ -67,7 +67,23 @@ export default function CvPage() {
           </p>
           <p className="mt-1 text-sm">
             <span className="font-medium">Certifications:</span>{" "}
-            {certifications.map((c) => `${c.name} (${c.issuer}, ${c.date})`).join("; ")}
+            {certifications.map((c, i) => (
+              <span key={c.name}>
+                {c.url ? (
+                  <a
+                    href={c.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-accent underline underline-offset-2"
+                  >
+                    {c.name}
+                  </a>
+                ) : (
+                  c.name
+                )}{" "}
+                ({c.issuer}, {c.date}){i < certifications.length - 1 ? "; " : ""}
+              </span>
+            ))}
           </p>
         </div>
       </section>
