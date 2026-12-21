@@ -187,6 +187,20 @@ export const projects: Entry[] = [
     links: [{ label: "Code", href: "https://github.com/Domenicj1/diabetes-readmission-prediction" }],
   },
   {
+    title: "Clinical Regression Modeling of Hospital Lab Utilization",
+    thumbnail: "/projects/cogs109-regression.svg",
+    org: "COGS 109 Group Project — UC San Diego",
+    location: "La Jolla, CA",
+    dates: "Oct 2026 – Dec 2026",
+    tags: ["Python", "pandas", "scikit-learn", "Regression", "Feature selection"],
+    summary:
+      "Three-person group project building and comparing multiple linear regression (MLR) models to predict lab procedure counts per inpatient encounter on the UCI Diabetes 130-US Hospitals dataset.",
+    bullets: [
+      "Built and compared 3 MLR models across ~100,000 inpatient encounters, using feature selection and error analysis in pandas and scikit-learn.",
+      "The cleaned dataset and patient-grouped splits from this group work became the foundation for my individual extension above (LightGBM readmission classification + patient-leakage analysis).",
+    ],
+  },
+  {
     title: "AI Log Triage Agent",
     thumbnail: "/projects/sentinel-triage.svg",
     org: "Personal project",
