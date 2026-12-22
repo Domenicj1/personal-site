@@ -155,7 +155,7 @@ export default function Home() {
           <li className="flex items-center gap-3">
             <Linkedin size={18} className="shrink-0 text-muted" aria-hidden="true" />
             <a href={profile.links.linkedin} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
-              linkedin.com/in/domenic-jernigan
+              https://www.linkedin.com/in/domenic-jernigan-249223328/
             </a>
           </li>
           <li className="flex items-center gap-3">
