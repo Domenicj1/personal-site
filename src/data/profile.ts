@@ -37,7 +37,7 @@ export const profile = {
   email: "jernigandomenic@gmail.com",
   links: {
     github: "https://github.com/Domenicj1",
-    linkedin: "https://linkedin.com/in/domenic-jernigan",
+    linkedin: "https://www.linkedin.com/in/domenic-jernigan-249223328/",
   },
   resumePdf: "/resume.pdf",
   photo: "/me.jpg",

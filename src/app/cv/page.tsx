@@ -41,7 +41,7 @@ export default function CvPage() {
         <h1 className="font-serif text-3xl font-semibold">{profile.name}</h1>
         <p className="mt-2 text-sm text-muted">
           {profile.location} · {profile.email} · github.com/Domenicj1 ·
-          linkedin.com/in/domenic-jernigan
+          linkedin.com/in/domenic-jernigan-249223328
         </p>
         <a
           href={profile.resumePdf}
